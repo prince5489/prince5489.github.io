@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+assets/hero.jpeg
+node_modules/
+.env*
