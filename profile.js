@@ -55,6 +55,7 @@ const profile = {
     }
   ],
   certificates: [
+    {name:'OpenAI AgentKit: Build AI Agents & Automate Workflows',issuer:'Udemy',date:'29 Dec 2026',file:'assets/Prince-Yadav-OpenAI-AgentKit.pdf'},
     {name:'Making Accessible Designs',issuer:'Adobe Digital Academy & Ladli Foundation Trust',date:'21 Dec 2026',file:'assets/Prince-Yadav-Making-Accessible-Designs.pdf'},
     {name:'Complete MySQL Bootcamp: Learn SQL Step by Step',issuer:'Udemy',date:'31 May 2026',file:'assets/Prince-Yadav-MySQL-Bootcamp.pdf'},
     {name:'Advanced Next.js & TypeScript Mastery',issuer:'Udemy',date:'Feb 2025',file:'nil'},
