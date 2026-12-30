@@ -143,7 +143,7 @@ function render(index){
   }
   grid.replaceChildren()
   const cert=index===1
-  const list=cert?profile.certificates:profile.projects
+  const list=cert?profile.certificates:[...profile.projects].sort((a,b)=>Number(!!b.pinned)-Number(!!a.pinned))
   list.forEach((item,i)=>{
     const tile=document.createElement('button')
     tile.className='tile'
@@ -151,23 +151,6 @@ function render(index){
     tile.innerHTML=cert?
       `<span class="cover cert"><small>${item.issuer}</small>${item.name}</span><span class="meta"><small>${item.date}</small>↓</span>`:
       `<span class="cover"><b>${item.symbol}</b>${item.name}</span><span class="meta"><small>${item.stack}</small>${icon('Github')}</span>`
-    if(item.featured && !cert){
-      tile.classList.add('featured')
-      tile.innerHTML=`
-        <span class="feature-copy">
-          <small>✦ Featured project</small>
-          <strong>${item.name}</strong>
-          <span>${item.tagline}</span>
-          <span class="feature-link">View project ↗</span>
-        </span>
-        <span class="feature-art">
-          <svg aria-hidden="true" viewBox="0 0 160 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M24 103V39L77 11l52 28v23M13 45l64-34 64 34M14 103h75M43 52h10v11H43zM43 78h10v11H43zM70 52h10v11H70zM70 103V78h15M97 52h10v8"/>
-            <circle cx="119" cy="86" r="25"/><path d="m107 86 8 8 16-17"/>
-          </svg>
-          <small>${item.stack}</small>
-        </span>`
-    }
     tile.onclick=()=>{
       $('#details h2').textContent=item.name
       $('#details p').textContent=cert?item.issuer+' · '+item.date:item.summary

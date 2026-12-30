@@ -18,8 +18,7 @@ const profile = {
   ],
   projects: [
     {
-      name:'CampusFix', featured:true, stack:'Next.js + PostgreSQL',
-      tagline:'Students request repairs in Hindi or English and get the final say on whether the job is done.',
+      name:'CampusFix', pinned:true, stack:'Next.js + PostgreSQL', symbol:'⌂',
       summary:'I built CampusFix so students in hostels and shared housing can follow a repair from the first report to the final check. A room QR code fills in the location, and students can describe the problem by voice in Hindi or English. AI suggests a category and priority for them to review. The system assigns an on-duty technician based on the type of repair and current workload. Students can review proof of the fix and reopen the ticket if the problem persists.',
       live:'https://mycampusfix.vercel.app/',
       github:'https://github.com/prince5489/Campusfix'
