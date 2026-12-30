@@ -60,7 +60,7 @@ const profile = {
     {name:'Complete MySQL Bootcamp: Learn SQL Step by Step',issuer:'Udemy',date:'31 May 2026',file:'assets/Prince-Yadav-MySQL-Bootcamp.pdf'},
     {name:'Advanced Next.js & TypeScript Mastery',issuer:'Udemy',date:'Feb 2025',file:'nil'},
     {name:'Full-Stack Development 101: What is Full-Stack Development?',issuer:'Simplilearn SkillUp',date:'11 Jan 2025',file:'assets/Prince-Yadav-Full-Stack-Development-101.pdf'},
-    {name:'Data Structures & Algorithms in C++',issuer:'Scaler Topics',date:'Jan 2025',file:'nil'},
+    {name:'Data Structures in C++ Course',issuer:'Scaler Topics',date:'09 Jan 2025',file:'assets/Prince-Yadav-Scaler-Data-Structures-Cpp.png'},
     {name:'Full Stack Web Development Specialization',issuer:'Coursera',date:'Jan 2025',file:'nil'}
   ],
   tech:'Html5 Css Javascript Typescript React Nextdotjs Nodedotjs Express Tailwindcss Python Mongodb Git Github Docker Vite Redis'.split(' ')
