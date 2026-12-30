@@ -159,3 +159,22 @@ h2{font-size:9.3vw}.tabs{margin:35px auto}.tabs button{font-size:12px}
 @media(max-height:600px) and (min-width:600px) and (max-width:760px){
  h1{font-size:16vw}.slogan{top:90px;font-size:6vw}.closeup{width:85svh;top:20%;left:52%}
 }
+
+/* The featured project occupies its own row above the project grid. */
+.tile.featured{grid-column:1/-1;display:grid;grid-template-columns:3fr 2fr;align-items:center;padding:clamp(24px,3.3vw,64px);text-align:left;gap:24px;background:radial-gradient(ellipse at 80% 105%,#681139,transparent 61%),repeating-linear-gradient(120deg,#ffffff08 0 1px,transparent 1px 23px),#100e12}
+.feature-copy,.feature-art{display:grid;gap:16px;color:white}
+.feature-copy small,.feature-link{color:var(--lime)}
+.feature-copy strong{font-size:clamp(36px,4.6vw,84px);letter-spacing:-.06em;line-height:1}
+.feature-copy>span:first-of-type{max-width:44ch;color:#ddd;font-size:clamp(15px,1.22vw,22px);line-height:1.55}
+.feature-link{font-weight:700;font-size:14px}
+.feature-art{justify-items:center;text-align:center}
+.feature-art svg{width:min(15vw,230px);fill:none;color:var(--pink)}
+.feature-art svg circle,.feature-art svg path:last-child{stroke:var(--lime)}
+.feature-art small{letter-spacing:.13em}
+@media(max-width:760px){
+  .tile.featured{grid-template-columns:1fr;position:relative}
+  .feature-art{justify-items:start}
+  .feature-art svg{position:absolute;right:16px;top:14px;width:48px}
+  .feature-copy small{font-size:9px;letter-spacing:.16em}
+  #details h2{font-size:clamp(24px,7vw,36px);overflow-wrap:anywhere}
+}
