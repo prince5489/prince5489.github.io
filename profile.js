@@ -61,6 +61,9 @@ const profile = {
     }
   ],
   certificates: [
+    {name:'Build a Backend REST API with Node JS from Scratch',issuer:'Udemy',date:'31 Dec 2026',file:'assets/Prince-Yadav-Node-REST-API.pdf'},
+    {name:'UIUX with Figma and Adobe XD',issuer:'Udemy',date:'31 Dec 2026',file:'assets/Prince-Yadav-UIUX.pdf'},
+    {name:'React.js Complete Guide: Build Interactive Web Applications',issuer:'Udemy',date:'30 Dec 2026',file:'assets/Prince-Yadav-React.pdf'},
     {name:'OpenAI AgentKit: Build AI Agents & Automate Workflows',issuer:'Udemy',date:'29 Dec 2026',file:'assets/Prince-Yadav-OpenAI-AgentKit.pdf'},
     {name:'Making Accessible Designs',issuer:'Adobe Digital Academy & Ladli Foundation Trust',date:'21 Dec 2026',file:'assets/Prince-Yadav-Making-Accessible-Designs.pdf'},
     {name:'Complete MySQL Bootcamp: Learn SQL Step by Step',issuer:'Udemy',date:'31 May 2026',file:'assets/Prince-Yadav-MySQL-Bootcamp.pdf'},
